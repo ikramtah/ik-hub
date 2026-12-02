@@ -12,7 +12,7 @@
 ## Day 1: Network planning
 - Wrote the IP addressing plan and the firewall rules (see network/addressing-plan.md)
 
-## Day 2: Network build
+## Day 1: Network build
 - Built the topology in Packet Tracer (router-on-a-stick, 4 VLANs)
 - Configured static IP addresses on all devices
 - Verified inter-VLAN routing with ping: all VLANs can reach each other
@@ -20,3 +20,8 @@
 - Problems encountered: the `ip config` command is invalid in Packet Tracer, the correct command is `ipconfig`.
   Pings sent before the PCs were configured stayed marked as "Failed" in the PDU list, so I retested from the command prompt.
 - Next: DHCP and ACLs
+## Day 1: DHCP
+- Configured DHCP pools on R1 for Admin, Employees and Guests (addresses 1-20 excluded)
+- Servers keep static IP addresses
+- Verified that PCs receive addresses automatically
+- Next: ACLs to block guests from internal networks
