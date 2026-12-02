@@ -1,0 +1,29 @@
+! Switch SW1 (Cisco 2960) - VLANs and trunk
+enable
+configure terminal
+hostname SW1
+vlan 10
+ name Admin
+vlan 20
+ name Employees
+vlan 30
+ name Servers
+vlan 99
+ name Guests
+exit
+interface fastEthernet0/1
+ switchport mode access
+ switchport access vlan 10
+interface fastEthernet0/2
+ switchport mode access
+ switchport access vlan 20
+interface fastEthernet0/3
+ switchport mode access
+ switchport access vlan 30
+interface fastEthernet0/4
+ switchport mode access
+ switchport access vlan 99
+interface gigabitEthernet0/1
+ switchport mode trunk
+end
+write memory

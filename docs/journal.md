@@ -6,7 +6,17 @@
 - Created a Telegram bot for notifications
 - Decision: the project must be 100% free and require no credit card.
   Everything runs locally with Docker. Cloud deployment will use a free tier without a card (e.g. Render).
+- Decision: all documentation is written in English.
 - Problems encountered: Telegram username was already taken, so I tried several names.
 
 ## Day 1: Network planning
 - Wrote the IP addressing plan and the firewall rules (see network/addressing-plan.md)
+
+## Day 2: Network build
+- Built the topology in Packet Tracer (router-on-a-stick, 4 VLANs)
+- Configured static IP addresses on all devices
+- Verified inter-VLAN routing with ping: all VLANs can reach each other
+- Known issue: guests can still reach servers and employees. ACLs will fix this.
+- Problems encountered: the `ip config` command is invalid in Packet Tracer, the correct command is `ipconfig`.
+  Pings sent before the PCs were configured stayed marked as "Failed" in the PDU list, so I retested from the command prompt.
+- Next: DHCP and ACLs

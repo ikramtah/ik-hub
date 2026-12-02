@@ -13,5 +13,19 @@ Docker, FastAPI, PostgreSQL, WordPress, n8n, Telegram Bot, pfSense, Cisco Packet
 - Automate notifications with n8n and Telegram
 - Monitor the infrastructure
 
+## Constraints
+The project is 100% free and needs no credit card. Everything runs locally with Docker.
+Cloud deployment uses a free tier without a card (for example Render).
+
+## Project structure
+| Folder | Content |
+|---|---|
+| `network/` | Packet Tracer file, addressing plan, device configurations |
+| `backend/` | REST API (coming soon) |
+| `wordpress/` | Website (coming soon) |
+| `automation/` | n8n workflows (coming soon) |
+| `monitoring/` | Monitoring setup (coming soon) |
+| `docs/` | Project journal and documentation |
+
 ## Status
-Work in progress. See docs/journal.md for the project log.
+Work in progress. See [docs/journal.md](docs/journal.md) for the project log.
