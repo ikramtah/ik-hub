@@ -25,3 +25,9 @@
 - Servers keep static IP addresses
 - Verified that PCs receive addresses automatically
 - Next: ACLs to block guests from internal networks
+## Day 4: Access control lists
+- Created ACLs EMPLOYEES-IN and GUESTS-IN on R1 (applied inbound on the sub-interfaces)
+- Guests can no longer reach any internal network
+- Employees can only reach the servers (web, DNS, ping), not the Admin VLAN
+- Verified with ping and the web browser; blocked packets are counted in "show access-lists"
+- Limitation: standard ACLs are stateless. A stateful firewall (pfSense) comes next.
